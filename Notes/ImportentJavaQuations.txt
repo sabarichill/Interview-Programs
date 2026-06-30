@@ -1,0 +1,423 @@
+1.Difference between set and list in java
+==========================================
+
+Interview Answer
+================
+
+"List and Set are interfaces in the Java Collection Framework. 
+A List maintains insertion order and allows duplicate elements, 
+whereas a Set does not allow duplicates and is primarily used to store unique elements. 
+List supports index-based access, while Set does not."
+
+| **List**                                       | **Set**                                                                  |
+| ---------------------------------------------- | ------------------------------------------------------------------------ |
+| Allows duplicate elements.                     | Does not allow duplicate elements.                                       |
+| Maintains insertion order.                     | May or may not maintain order (depends on implementation).               |
+| Elements can be accessed using an index.       | No index-based access.                                                   |
+| Multiple null values are allowed.              | Only one null value is allowed (in most implementations like `HashSet`). |
+| Extends the `List` interface.                  | Extends the `Set` interface.                                             |
+| Examples: `ArrayList`, `LinkedList`, `Vector`. | Examples: `HashSet`, `LinkedHashSet`, `TreeSet`.                         |
+
+
+2.Difference between Array and Arraylist in java
+==========================================
+
+Interview Answer
+================
+
+"An Array is a fixed-size data structure that can store primitives and objects, 
+while an ArrayList is a resizable collection class from the Java Collection Framework 
+that can dynamically grow or shrink. Arrays provide better performance, 
+whereas ArrayLists offer more flexibility through built-in methods such as add(), remove(), and size()."
+
+| **Array**                                           | **ArrayList**                                                   |
+| --------------------------------------------------- | --------------------------------------------------------------- |
+| Fixed size.                                         | Dynamic size (can grow or shrink).                              |
+| Can store primitive data types and objects.         | Stores only objects (use wrapper classes for primitives).       |
+| Size must be specified at creation time.            | No need to specify size initially.                              |
+| Faster than ArrayList because it has less overhead. | Slightly slower due to dynamic resizing and additional methods. |
+| Length is accessed using `length`.                  | Size is accessed using `size()` method.                         |
+| Part of Java language.                              | Part of Collection Framework (`java.util`).                     |
+
+
+3.Difference Between HashSet, LinkedHashSet, and TreeSet
+======================================================
+
+Interview Answer
+================
+
+"HashSet, LinkedHashSet, and TreeSet are implementations of the Set interface. 
+HashSet stores unique elements without maintaining any order and provides the best performance. 
+LinkedHashSet maintains the insertion order of elements. 
+TreeSet stores unique elements in sorted order using a Red-Black Tree and is slower than HashSet and LinkedHashSet due to sorting operations."
+
+All three implement the Set interface, so they:
+❌ Do not allow duplicates
+❌ Do not support indexing
+
+| Feature                       | HashSet                     | LinkedHashSet                | TreeSet                            |
+| ----------------------------- | --------------------------- | ---------------------------- | ---------------------------------- |
+| **Order**                     | Does not maintain any order | Maintains insertion order    | Maintains sorted (ascending) order |
+| **Duplicates**                | Not allowed                 | Not allowed                  | Not allowed                        |
+| **Null Values**               | Allows one `null`           | Allows one `null`            | Does not allow `null`              |
+| **Performance**               | Fastest                     | Slightly slower than HashSet | Slower than both (`O(log n)`)      |
+| **Underlying Data Structure** | Hash Table                  | Hash Table + Linked List     | Red-Black Tree                     |
+| **Sorting**                   | No sorting                  | No sorting                   | Automatically sorts elements       |
+
+
+HashSet          -> Unique + No Order
+LinkedHashSet    -> Unique + Insertion Order
+TreeSet          -> Unique + Sorted Order
+
+4.Parent Class of Exception in java
+==================================
+The parent class of Exception is 'Throwable'.
+
+Object
+   ↓
+Throwable -> Error
+   ↓
+Exception
+   ↓
+RuntimeException
+   ↓
+ArithmeticException
+
+5.Difference between Exception and Error in Java
+================================================
+
+|                                       **Exception**                                                  |                                   **Error**                                                                    |
+| ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| An exception is a problem that occurs during program execution and can be handled by the programmer. | An error is a serious problem that usually cannot be handled by the programmer. |
+| Exceptions are recoverable.                                                                          | Errors are generally unrecoverable.                                             |
+| They occur due to issues like invalid input, file not found, database connection failure, etc.       | They occur due to system-level issues like memory shortage or JVM failure.      |
+| Exceptions can be caught using `try-catch` blocks.                                                   | Errors are not typically caught or handled.                                     |
+| Example: `NullPointerException`, `IOException`, `SQLException`.                                      | Example: `OutOfMemoryError`, `StackOverflowError`, `VirtualMachineError`.       |
+
+Interview Answer
+================
+
+"An Exception is a condition that occurs during program execution and can be handled using exception handling mechanisms like try-catch.
+ An Error is a serious issue related to the system or JVM that generally cannot be handled by the application.
+ For example, FileNotFoundException is an exception, whereas OutOfMemoryError is an error."
+
+Throwable
+├── Error
+│   ├── OutOfMemoryError
+│   └── StackOverflowError
+│
+└── Exception
+    ├── IOException
+    ├── SQLException
+    └── RuntimeException
+        ├── NullPointerException
+        └── IndexOutOfBoundsException
+
+6.Can we use multiple catch block in java?
+==========================================
+
+"Yes, Java supports multiple catch blocks for a single try block. 
+They allow handling different types of exceptions separately.
+The catch blocks should be ordered from the most specific exception to the most general exception,
+and only the first matching catch block will be executed."
+
+ex:
+===
+
+try {
+    int arr[] = {1, 2, 3};
+    System.out.println(arr[5]); // ArrayIndexOutOfBoundsException
+} catch (ArrayIndexOutOfBoundsException e) {
+    System.out.println("Array index is invalid.");
+} catch (ArithmeticException e) {
+    System.out.println("Arithmetic error occurred.");
+} catch (Exception e) {
+    System.out.println("General exception occurred.");
+}
+
+7.what are the ways to handle the exceptions ? 
+==============================================
+
+Interview Answer
+===============
+
+"Java provides five common exception handling techniques: 
+Try-Catch, Try with Multiple Catch Blocks, Try-Catch-Finally, Try-Finally, and Try-With-Resources. 
+These techniques help handle exceptions, perform cleanup activities, and manage resources efficiently."
+
+5 Ways to Handle Exceptions in Java
+===================================
+
+1. Try-Catch Block
+=================
+Used to catch and handle an exception.
+try {
+    int result = 10 / 0;
+} catch (ArithmeticException e) {
+    System.out.println("Exception handled");
+}
+
+2. Try with Multiple Catch Blocks
+=================================
+Used when different exceptions need different handling.
+try {
+    String s = null;
+    System.out.println(s.length());
+} catch (NullPointerException e) {
+    System.out.println("Null Pointer Exception");
+} catch (Exception e) {
+    System.out.println("General Exception");
+}
+
+3. Try-Catch-Finally Block
+==========================
+The finally block executes whether an exception occurs or not.
+try {
+    int result = 10 / 0;
+} catch (ArithmeticException e) {
+    System.out.println("Exception handled");
+} finally {
+    System.out.println("Finally block executed");
+}
+
+4. Try-Finally Block
+====================
+Used when you don't want to catch the exception but still need cleanup code.
+try {
+    int result = 10 / 0;
+} finally {
+    System.out.println("Resource released");
+}
+
+5. Try-With-Resources Block
+===========================
+Introduced in Java 7. Resources are automatically closed.
+try (BufferedReader br =
+         new BufferedReader(new FileReader("test.txt"))) {
+    System.out.println(br.readLine());
+} catch (IOException e) {
+    System.out.println("Exception handled");
+}
+
+8. What is the difference between checked and unchecked exception?
+===============================================================
+
+Interview Answer
+===============
+
+--> "Checked exceptions are exceptions that are checked at compile-time, 
+    and must be either caught or declared to be thrown by the method. 
+
+--> Unchecked exceptions are exceptions that are not checked at compile-time, 
+    and are typically caused by programming errors or logical errors."
+
+9.what is finally keyword in java why we are using?
+===================================================
+
+Interview Answer
+===============
+
+"The finally keyword in Java is used to define a block of code that always executes 
+after the try and catch blocks, regardless of whether an exception occurs. 
+It is mainly used for cleanup activities such as closing files, database connections, 
+and other resources to prevent resource leaks."
+
+Key Points for Interviews
+=========================
+
+--> The finally block always executes whether an exception occurs or not.
+--> It is mainly used for resource cleanup.
+--> A try block can have a finally block with or without a catch block.
+--> The finally block may not execute only in rare cases such as:
+        1. System.exit()
+        2. JVM crash or shutdown
+
+10. What is the difference between throw and throws?
+====================================================
+
+Interview Answer
+================
+
+"throw is used to explicitly create and throw an exception from within a method, 
+whereas throws is used in the method declaration to indicate that the method may throw 
+one or more exceptions and that the caller is responsible for handling them."
+
+Easy Memory Trick
+=================
+throw → Throws an exception object.
+throws → Declares possible exceptions.
+
+| `throw`                                       | `throws`                                                 |
+| --------------------------------------------- | -------------------------------------------------------- |
+| Used to explicitly throw an exception.        | Used to declare exceptions that a method may throw.      |
+| Followed by an exception object.              | Followed by exception class names.                       |
+| Used inside a method body.                    | Used in the method signature.                            |
+| Throws one exception at a time.               | Can declare multiple exceptions separated by commas.     |
+| Transfers control to the nearest catch block. | Informs the caller that the method may throw exceptions. |
+
+
+Example of throw
+================
+public class Test {
+    public static void main(String[] args) {
+        int age = 15;
+
+        if (age < 18) {
+            throw new ArithmeticException("Not eligible to vote");
+        }
+    }
+}
+
+Example of throws
+=================
+import java.io.*;
+public class Test {
+    void readFile() throws IOException {
+        FileReader file = new FileReader("test.txt");
+    }
+}
+
+11. Final Keyword and Static keyword in Java ?
+===========================
+
+final Keyword in Java
+=====================
+
+The final keyword is used to restrict modification.
+
+1. Final Variable
+=================
+
+A final variable cannot be reassigned once initialized.
+
+final int x = 10;
+// x = 20; // Compile-time Error
+
+2. Final Method
+===============
+
+A final method cannot be overridden by a subclass.
+
+class Parent {
+    final void display() {
+        System.out.println("Final Method");
+    }
+}
+
+3. Final Class
+==============
+
+A final class cannot be inherited.
+
+final class Test {
+}
+
+// class Child extends Test {} // Compile-time Error
+
+Interview Answer for final
+==========================
+
+final is a non-access modifier used to restrict changes. 
+A final variable cannot be reassigned.
+a final method cannot be overridden.
+a final class cannot be inherited.
+
+static Keyword in Java
+======================
+
+The static keyword belongs to the class rather than an object.
+
+1. Static Variable
+=================
+
+Shared among all objects of the class.
+
+class Employee {
+    static String company = "ABC";
+}
+
+2. Static Method
+================
+
+Can be called without creating an object.
+
+class Test {
+    static void show() {
+        System.out.println("Static Method");
+    }
+
+    public static void main(String[] args) {
+        show();
+    }
+}
+
+3. Static Initializer
+=====================
+
+Executes once when the class is loaded.
+
+class Test {
+    static {
+        System.out.println("Static Block Executed");
+    }
+}
+
+Interview Answer
+=================
+
+"static is used for memory management and belongs to the class rather than objects. 
+Static variables are shared by all objects, static methods can be called without creating an object, 
+and static blocks execute once when the class is loaded."
+
+Difference Between final and static
+===================================
+
+            final	                            static
+Used to restrict modification.  	Used to share members at the class level.
+Variable value cannot be changed.	Variable is shared among all objects.
+Method cannot be overridden.	    Method can be called without creating an object.
+Class cannot be inherited.	        Cannot be applied to a top-level class.
+
+12. Explain Class loading process in Java?
+=============================================
+
+CLASS LOADING PROCESS :
+============================
+Step 1: 
+=======
+A block of memory will be created inside the class static Area along with the class name.
+
+Step 2: 
+========
+All the methods are get loaded inside the method area and if the method is static 
+then the reference/address of the method is get stored inside the class static Area.
+
+Step 3:
+=======
+If the class has any static variables they are loaded inside the class static area with default value.
+
+Step 4:
+=======
+If the class has any static initializers they will be loaded.
+
+    ->single line static initializer will be loaded inside the class static area
+
+    ->multi line static initializer will be loaded in the method area and 
+      the reference/address will be stored inside the class static area.
+
+The loading process of the class is completed , then jvm will call the main method of the class.
+
+
+Note:
+
+If program contains any static Initializers they will be executed from top to bottom order before the main method.
+
+13. Explain about upcasting ? merits and demerits of upcasting ?
+================================================================
+
+Why do we use upcasting?
+========================
+
+ We use upcasting to achieve runtime polymorphism, code reusability, and loose coupling.
+ It allows a parent reference to point to different child objects, making the code more flexible, maintainable, and extensible.
+ The drawback is that child-specific methods cannot be accessed directly without downcasting.

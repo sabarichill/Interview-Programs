@@ -1,0 +1,57 @@
+Queue Basics
+============
+
+Important Methods
+=================
+
+Queue<Integer> q = new LinkedList<>();
+
+q.add(10);      // Insert
+q.offer(20);    // Insert
+
+q.remove();     // Remove
+q.poll();       // Remove
+
+q.element();    // Front element
+q.peek();       // Front element
+
+enqueue()
+dequeue()
+isFull()
+isEmpty()
+
+Deque (Double Ended Queue)
+==========================
+
+Important Methods
+=================
+
+dq.addFirst(10);
+dq.addLast(20);
+
+dq.removeFirst();
+dq.removeLast();
+
+dq.peekFirst();
+dq.peekLast();
+
+Most Asked Queue Interview Programs
+==================================
+
+✅ Reverse Queue
+✅ Queue Traversal
+✅ Circular Queue
+✅ Queue Using Array
+✅ Queue Using Two Stacks
+✅ First Non-Repeating Character
+✅ Generate Binary Numbers
+✅ Priority Queue Sorting
+✅ Sliding Window Maximum
+✅ K Largest Elements
+✅ LRU Cache (Deque + HashMap)
+✅ Palindrome Check using Deque
+✅ Stack using Deque
+✅ Queue using Deque
+
+
+

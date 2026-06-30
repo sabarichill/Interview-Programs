@@ -1,0 +1,26 @@
+Set Collections, interviewers usually focus on:
+===============================================
+
+Difference between HashSet, LinkedHashSet, and TreeSet
+Removing duplicates
+Sorting
+Finding common elements
+Set operations (Union, Intersection)
+
+One-Line Interview Answer
+==========================
+HashSet → Fastest, no order.
+LinkedHashSet → Maintains insertion order.
+TreeSet → Maintains sorted order.
+
+Most Asked Set Interview Programs
+=================================
+✅ Remove Duplicates from Array
+✅ Remove Duplicates from String
+✅ Find Common Elements
+✅ Union of Two Sets
+✅ Intersection of Two Sets
+✅ Find First Non-Repeated Character
+✅ Sort Elements using TreeSet
+✅ Find Largest and Smallest Element
+✅ Print Elements in Reverse Order

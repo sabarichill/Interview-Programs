@@ -1,0 +1,17 @@
+Stack Programs
+==============
+
+Basic Operations
+================
+push()
+pop()
+peek()
+isEmpty()
+
+Most Important Programs
+========================
+✅ Balanced Parentheses
+✅ Reverse String
+✅ Next Greater Element
+✅ Decimal to Binary
+✅ Evaluate Postfix Expression

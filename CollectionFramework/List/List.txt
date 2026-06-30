@@ -1,0 +1,19 @@
+Common Interview Questions
+==========================
+
+| Question                                       | Answer     |
+| ---------------------------------------------- | ---------- |
+| Which List is fastest?                         | ArrayList  |
+| Which List is thread-safe?                     | Vector     |
+| Which List uses Doubly Linked List?            | LinkedList |
+| Which List is best for random access?          | ArrayList  |
+| Which List is best for frequent insert/delete? | LinkedList |
+| Does List allow duplicates?                    | Yes        |
+| Does List maintain insertion order?            | Yes        |
+| Can List store null values?                    | Yes        |
+
+One-Line Interview Answer
+=========================
+ArrayList → Fast access, backed by dynamic array.
+LinkedList → Fast insertion/deletion, backed by doubly linked list.
+Vector → Thread-safe version of ArrayList (slower due to synchronization).

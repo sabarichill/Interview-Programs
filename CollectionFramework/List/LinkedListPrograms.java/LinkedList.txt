@@ -1,0 +1,18 @@
+LinkedList Programs
+===================
+
+Basic Operations
+================
+addFirst()
+addLast()
+removeFirst()
+removeLast()
+
+Most Important Programs
+========================
+✅ Reverse LinkedList
+✅ Find Middle Node
+✅ Detect Loop
+✅ Remove Nth Node From End
+✅ Merge Two LinkedLists
+✅ Count Nodes

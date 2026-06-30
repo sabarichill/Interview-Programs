@@ -1,0 +1,50 @@
+Map Hierarchy
+=============
+
+Map
+ ├── HashMap
+ ├── LinkedHashMap
+ ├── TreeMap
+ └── Hashtable
+
+Difference between : HashMap and Hashtable
+=============================================
+ 
+   HashMap           Hashtable
+   =======           =========
+
+Not Synchronized	Synchronized
+Faster              Slower
+Allows One Null Key	No Null Key
+Allows Null Values	No Null Values
+
+Most Asked Map Coding Questions
+===============================
+
+✅ Frequency Count
+✅ Character Frequency
+✅ Word Frequency
+✅ Remove Duplicates
+✅ First Repeated Character
+✅ First Non-Repeated Character
+✅ Duplicate Characters
+✅ Two Sum Problem
+✅ Group Anagrams
+✅ LRU Cache
+✅ Employee Count by Department
+✅ Sort HashMap by Key
+✅ Find Highest Frequency Element
+✅ Count Words in a String using HashMap
+✅ Sort Map by Values
+✅ Top K Frequent Elements
+
+Interviewers often ask:
+=======================
+
+What is hashing?
+What is a bucket?
+What is hashCode()?
+What is equals()?
+What is collision?
+How does HashMap store data?
+Why is HashMap O(1)?

@@ -1,0 +1,65 @@
+PROTECHSOFT INTERVIEW QUESTIONS
+================================
+
+1.what is this keyword in java? how it is used in constructors and instance of methods (non static methods) ?
+
+Ans: 
+
+this
+====
+it is a keyword
+it holds the current executing object address
+whenever local variables and non static variable are having same name to differentiate non static variable we are using 'this' keyword
+this keyword can be used only inside the non static context
+
+case 1 : Uses of this keyword in constructors
+==============================================
+ex:
+prog1.java
+
+case 2 : Uses of this keyword in instance methods (non static methods)
+======================================================================
+ex:
+prog2.java
+
+2.Didcuss the role of the super keyword in java. How is it used in constructors and method calls ?
+
+Ans: 
+
+super
+=====
+it is a keyword
+by using super keyword we can access the parent class members
+it can be used only inside the constructor , non static method and multi line non static initializer
+it can be used only inside the non static context
+
+case 1 : Calling the parent class constructor by using super() statement
+========================================================================
+ex:
+prog3.java
+
+case 2 : Calling the parent class method by using super keyword
+===============================================================
+--> whenever parent class and child class having a method with the same name to differentiate parent class method we are using super keyword
+ex:
+prog4.java   
+
+
+
+PROTECHSOFT INTERVIEW QUESTIONS
+
+1.Discuss the importance of typecasting in Java. When is implicit casting used, and when is explicit casting necessary?
+
+2.WAJP to calculate the fibonacci series up to a given number of terms 
+
+3.Write a Java program to calculate the sum of all prime numbers within a given range
+ 
+4.Write a Java program to check if a given number is a palindrome or not.
+
+5.What is this keyword in Java? How is it used in constructors and instance methods?
+
+6.Discuss the role of the super keyword in Java. How is it used in constructors and method calls?
+
+7.Write a Java program to implement a binary search algorithm for a sorted array.
+
+8.Write a Java program to find the largest and smallest elements in an array.

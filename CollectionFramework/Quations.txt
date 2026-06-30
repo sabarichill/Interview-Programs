@@ -1,0 +1,18 @@
+Must-Practice Collection Programs
+=================================
+
+Frequency Count using HashMap
+Remove Duplicates using HashSet
+Common Elements in Two Arrays
+First Non-Repeated Character
+Sort Objects using Comparable
+Sort Objects using Comparator
+Group Anagrams
+Pair With Given Sum
+Top K Elements
+LRU Cache using LinkedHashMap
+HashMap Internal Working
+ArrayList vs LinkedList Programs
+TreeSet Sorting
+PriorityQueue Programs
+Iterator and ListIterator Programs

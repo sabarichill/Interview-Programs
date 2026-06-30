@@ -1,0 +1,57 @@
+JDBC Limitation
+================
+
+1. forced to know sql (not object oriented)
+2. Mannual table creation is mandatory
+3. Exception handling is compulsory
+4. Every Operations hits the database directly
+5. Java objects cannot directly mapped to database tables
+6. Boilerplate code is repeatated
+
+What is framework
+=================
+
+1. It is an application used to develop other applications
+2. collection of pre-built libraries, classes and interfaces
+3. usage =>  eliminate boilerplate code
+         =>  speedsup development
+
+What is hibernate ORM
+=====================
+
+1. Hibernate is an open-source java-based ORM (Object Relational Mapping) tool
+2. It acts as a bridge between java objects and relational database
+3. Alternative for JDBC
+4. It is common with all DBMS vendors
+5. Maps => java class -> Database Tables , java variables -> Database Columns , java datatypes -> Database datatypes
+6. Automatically creates tables from entity classes 
+7. Automatically Handles checked exception
+
+ORM
+====
+
+1. ORM stands for Object Relational Mapping
+2. Storing objects outside the heap area for future access
+3. Overcome JDBC limitations
+4. Three ORM framework in java:
+        -> Hibernate,iBatis,Toplink/EclipseLink
+5. ORM framework depends on POJO (plain old java object) lasses , to keep them lightwaight
+
+=> ORM used to archive java Persistence
+
+Data Persistence
+================
+
+1. Storing objects outside the heap area for future access
+2. It is not lost - After the program stops
+3. Store object states in => file , database 
+4. Hibernate(ORM) , JPA main purpose is to faciliate data persistence
+
+JPA
+===
+
+1. JPA stands for Java Persistence API
+2. It is a set of java specification , that defines how java objects can be mapped to relational database tables
+3. If a developer wanted to switch from hibernate to iBatis , they had to rewrite the entire applications ,
+4. JPA provides a common specification that all ORm frameworks impliment , making it easy to switch provides.
+

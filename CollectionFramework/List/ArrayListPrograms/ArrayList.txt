@@ -1,0 +1,22 @@
+ArrayList programs
+==================
+
+Basic Operations
+================
+add()
+remove()
+get()
+set()
+contains()
+
+Most Important Programs
+========================
+✅ Frequency Count
+✅ Remove Duplicates
+✅ Find Missing Number
+✅ Find Duplicate Number
+✅ Second Largest Element
+✅ Rotate Array
+✅ Reverse Array
+✅ Move Zeros to End
+✅ Pair With Given Sum
